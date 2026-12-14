@@ -1,3 +1,4 @@
+![Uploading 6df012731e88a7993b7664931934ed880b23cb2a0ae3b0cd6d02dc9c0c4c9f13.png.webp…]()
 What it does:
 It is a custom-designed PCB that lights up an LED when connected to a 5V power supply. A 330Ω resistor limits the current and protects the LED. It can be used as a power indicator in electronic devices and robotics projects.
 
